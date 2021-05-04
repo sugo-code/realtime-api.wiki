@@ -15,22 +15,15 @@ Leaves a socket.io room, if Id is not specified leaves all the rooms the client 
   * id: Integer (Optional)
 
 ## Server side
-### reading:temperature
+### parameter:reading
 
 * Parameters: 
-  * value: Double (C)
+  * type: String (temperature, pressure, humidity, capacity)
+  * value: Double (C, hPa, g/m^3, 0-100%)
 
-### reading:pressure
-
-* Parameters: 
-  * value: Double (hPa)
-
-### reading:humidity
+### parameter:threshold-reached
 
 * Parameters: 
-  * value: Double (g/m^3)
-
-### reading:capacity
-
-* Parameters: 
-  * value: Double (0 to 100)
+  * type: String (temperature, pressure, humidity, capacity)
+  * offset: Double
+  * value: Double (C, hPa, g/m^3, 0-100%)
