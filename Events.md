@@ -20,6 +20,7 @@ Leaves a socket.io room, if Id is not specified leaves all the rooms the client 
 * Parameters: 
   * type: String (temperature, pressure, humidity, capacity)
   * value: Double (C, hPa, g/m^3, 0-100%)
+  * active: Boolean (if type == capacity)
 
 ### parameter:threshold-reached
 
